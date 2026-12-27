@@ -8,9 +8,9 @@
 
 ## `01` — A LITTLE ABOUT ME
 
-Hey, I'm **Srijan**, an Electrical Engineering undergraduate at **NIT Jamshedpur**, currently in my 5th semester.
+Hey, I'm **Srijan**, an Electrical Engineering undergraduate at **NIT Jamshedpur**.
 
-My interests extend beyond traditional engineering. I enjoy building software, understanding complex systems, experimenting with AI and exploring how ideas translate into real-world applications.
+I enjoy building software, understanding complex systems, experimenting with AI and exploring how ideas translate into real-world applications.
 
 I like getting into the internals of things — whether that's understanding a function in a large codebase, debugging a backend issue or figuring out how an AI pipeline works.
 
