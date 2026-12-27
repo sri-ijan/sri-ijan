@@ -1,5 +1,6 @@
  <h1 align="center">Hello, I'm Srijan</h1>
-
+ 
+<h2 align="center">Socials: </h2>
 <p align="center">
   <a href="https://www.linkedin.com/in/srijan-kumar-pandey-a4459b328/">LinkedIn</a>
   &nbsp;·&nbsp;
