@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=210&color=0:080D19,45:142744,100:263F63&text=HELLO%2C%20I'M%20SRIJAN&fontColor=EAF2FF&fontSize=48&fontAlignY=40&desc=ENGINEERING%20MINDSET.%20SOFTWARE%20BUILDER.&descSize=13&descColor=8DBBFF&descAlignY=65&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&height=210&color=0:080D19,45:142744,100:263F63&text=HELLO%2C%20I'M%20SRIJAN&fontColor=EAF2FF&fontSize=48&fontAlignY=40" width="100%" />
 
 <br/>
 
