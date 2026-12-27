@@ -1,19 +1,10 @@
-<div align="center">
+ <h1 align="center">Hello, I'm Srijan</h1>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=210&color=0:080D19,45:142744,100:263F63&text=HELLO%2C%20I'M%20SRIJAN&fontColor=EAF2FF&fontSize=48&fontAlignY=40" width="100%" />
-
-<br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=2800&pause=900&color=70B7FF&center=true&vCenter=true&width=650&lines=EE+Undergraduate+%40+NIT+Jamshedpur;Exploring+Software+%26+AI;Building+things+that+solve+real+problems;Learning+by+building%2C+breaking+%26+rebuilding" />
-
-<br/>
-
-[![GitHub](https://img.shields.io/badge/GitHub-sri--ijan-101827?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sri-ijan)
-[![NIT Jamshedpur](https://img.shields.io/badge/NIT-Jamshedpur-101827?style=for-the-badge&logo=google-scholar&logoColor=70B7FF)](https://www.nitjsr.ac.in/)
-
-</div>
-
----
+<p align="center">
+  <a href="https://www.linkedin.com/in/srijan-kumar-pandey-a4459b328/">LinkedIn</a>
+  &nbsp;·&nbsp;
+  <a href="mailto:srijann0408@gmail.com">Email</a>
+</p>
 
 ## `01` — A LITTLE ABOUT ME
 
@@ -110,18 +101,13 @@ A Chrome extension focused on productivity, interactive learning and reliable fo
 
 </td>
 </tr>
-<tr>
-<td colspan="2" valign="top">
-
-### ◈ UrbanMiles
-
-A project from my development journey.
-
-[Explore repository →](https://github.com/sri-ijan/UrbanMiles)
-
-</td>
-</tr>
 </table>
+
+<p align="center">
+  <a href="https://github.com/sri-ijan?tab=repositories">
+    <b>Explore More →</b>
+  </a>
+</p>
 
 ## `04` — MY TOOLBOX
 
@@ -155,4 +141,6 @@ A project from my development journey.
 
 [![GitHub Profile](https://img.shields.io/badge/Explore-My%20Repositories-142744?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sri-ijan?tab=repositories)
 
-</div
+</div>
+
+Thanks for stopping by. Feel free to explore my repositories.
